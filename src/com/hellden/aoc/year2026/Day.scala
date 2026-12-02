@@ -26,7 +26,7 @@ trait Day[R](day: Int):
   private val directory: Path = Path.of(f"input/day$day%02d")
 
   private val examples: List[String] =
-    Files.newDirectoryStream(directory, "example*.txt").asScala.map(Files.readString).toList
+    Files.newDirectoryStream(directory, "example*.txt").asScala.toList.sorted.map(Files.readString)
 
   private val input: String =
     Files.readString(directory.resolve("input.txt"))
