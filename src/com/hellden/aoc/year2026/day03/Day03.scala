@@ -1,8 +1,8 @@
-package com.hellden.aoc.year2026.day01
+package com.hellden.aoc.year2026.day03
 
-import com.hellden.aoc.year2025.{Day, SolutionFirst, SolutionFull}
+import com.hellden.aoc.year2025.*
 import com.hellden.grid.Direction.*
-import com.hellden.grid.{Grid, Position}
+import com.hellden.grid.*
 
 object Day03 extends Day[BigInt](3):
   override val answers: List[List[BigInt]] = List(
