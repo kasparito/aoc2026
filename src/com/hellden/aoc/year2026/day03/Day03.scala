@@ -1,6 +1,6 @@
 package com.hellden.aoc.year2026.day03
 
-import com.hellden.aoc.year2025.*
+import com.hellden.aoc.year2026.*
 import com.hellden.grid.Direction.*
 import com.hellden.grid.*
 

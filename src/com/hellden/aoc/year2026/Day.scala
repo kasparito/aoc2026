@@ -1,4 +1,4 @@
-package com.hellden.aoc.year2025
+package com.hellden.aoc.year2026
 
 import java.nio.file.{Files, Path}
 import scala.concurrent.duration.Duration

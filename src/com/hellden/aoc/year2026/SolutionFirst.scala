@@ -1,4 +1,4 @@
-package com.hellden.aoc.year2025
+package com.hellden.aoc.year2026
 
 trait SolutionFirst[R]:
   def part1: R

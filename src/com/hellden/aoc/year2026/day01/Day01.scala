@@ -1,6 +1,6 @@
 package com.hellden.aoc.year2026.day01
 
-import com.hellden.aoc.year2025.*
+import com.hellden.aoc.year2026.*
 
 object Day01 extends Day[BigInt](1):
   override val answers: List[List[BigInt]] = List(

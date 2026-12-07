@@ -1,6 +1,6 @@
 package com.hellden.aoc.year2026.day04
 
-import com.hellden.aoc.year2025.*
+import com.hellden.aoc.year2026.*
 
 import scala.annotation.tailrec
 
